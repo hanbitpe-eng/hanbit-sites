@@ -3,8 +3,6 @@
 <head>
 <meta charset="utf-8">
 <meta name="robots" content="noindex, nofollow">
-<script>(function(){try{if(sessionStorage.getItem('hb-ok')==='1')return}catch(e){}document.documentElement.className+=' locked'})();</script>
-<style>html.locked body>*:not(#gate){display:none!important}#gate{display:none}html.locked #gate{display:flex;position:fixed;inset:0;z-index:99;background:#5e1015;color:#fff;align-items:center;justify-content:center;padding:20px;font-family:'Malgun Gothic','Noto Sans KR',system-ui,sans-serif}#gate form{max-width:360px;width:100%;text-align:center}#gate h1{font-size:22px;margin:0 0 8px;font-weight:800}#gate p{margin:0 0 20px;color:#e8d5a3;font-size:15px}#gate input{width:100%;font-size:28px;letter-spacing:.5em;text-align:center;padding:12px;border-radius:10px;border:2px solid #c9a24a;background:#fff;color:#241c1c}#gate button{margin-top:14px;width:100%;font:inherit;font-weight:700;font-size:17px;padding:13px;border-radius:999px;border:2px solid #c9a24a;background:#c9a24a;color:#5e1015;cursor:pointer}#gate .err{color:#ffd2d2;min-height:1.5em;margin-top:10px;font-size:15px}</style>
 
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>기업 후원 제안서 · 크리스마스 칸타타 사랑문화관람 후원</title>
@@ -288,10 +286,5 @@ footer strong{color:var(--gold-soft);font-family:var(--serif);font-size:19px;dis
   });
 })();
 </script>
-<div id="gate" role="dialog" aria-label="비밀번호 입력"><form id="gform"><h1>한빛인성교육사회적협동조합</h1><p>안내받은 비밀번호 4자리를 입력해 주세요</p><input id="gpin" type="password" inputmode="numeric" pattern="[0-9]*" maxlength="4" autocomplete="off" aria-label="비밀번호 4자리"><button type="submit">열기</button><div class="err" id="gerr" role="alert"></div></form></div>
-<script>(function(){var H="7c6886ff572fd550ea7fb64059a9f7082863f528c60f99a397dcd9b66fcab25f";var f=document.getElementById('gform');if(!f)return;
-async function sha(s){var b=await crypto.subtle.digest('SHA-256',new TextEncoder().encode(s));return Array.from(new Uint8Array(b)).map(function(x){return x.toString(16).padStart(2,'0')}).join('')}
-f.addEventListener('submit',async function(e){e.preventDefault();var v=document.getElementById('gpin').value;var ok=false;try{ok=(await sha(v))===H}catch(x){}
-if(ok){try{sessionStorage.setItem('hb-ok','1')}catch(x){}document.documentElement.className=document.documentElement.className.replace(' locked','')}else{document.getElementById('gerr').textContent='비밀번호가 맞지 않습니다';document.getElementById('gpin').value='';}});})();</script>
 </body>
 </html>
