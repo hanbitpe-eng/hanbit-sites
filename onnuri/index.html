@@ -258,6 +258,7 @@ footer b{color:#fff}
         <button id="mMonthly" aria-pressed="false">정기후원 (CMS 자동이체)</button>
       </div>
       <p class="tip" id="modeTip"></p>
+      <p class="tip">일시후원 · 정기후원 버튼을 누르면 후원 신청 창이 열립니다.</p>
     </div>
   </div>
 </section>
@@ -444,8 +445,15 @@ footer b{color:#fff}
     });
   });
   function setMode(m){monthly=m;mOnce.setAttribute('aria-pressed',!m);mMonthly.setAttribute('aria-pressed',m);render();}
-  mOnce.addEventListener('click',function(){setMode(false)});
-  mMonthly.addEventListener('click',function(){setMode(true)});
+  var DONATE_URL='https://my.bankcms.co.kr/NH4pFB';
+  function openDonate(){
+    var w=480,h=820,l=Math.max(0,Math.round((screen.width-w)/2)),t=Math.max(0,Math.round((screen.height-h)/2));
+    var pop=window.open(DONATE_URL,'onnuriDonate','width='+w+',height='+h+',left='+l+',top='+t+',scrollbars=yes,resizable=yes');
+    if(!pop){pop=window.open(DONATE_URL,'_blank');}
+    if(!pop){window.location.href=DONATE_URL;}else{try{pop.focus()}catch(e){}}
+  }
+  mOnce.addEventListener('click',function(){setMode(false);openDonate()});
+  mMonthly.addEventListener('click',function(){setMode(true);openDonate()});
 
   var toast=document.getElementById('toast');
   function show(msg){toast.textContent=msg;toast.classList.add('show');setTimeout(function(){toast.classList.remove('show')},1800)}
