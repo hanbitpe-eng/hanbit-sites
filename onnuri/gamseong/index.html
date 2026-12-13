@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>만원의 후원으로 따뜻한 온기를 전합니다 | 온누리행복나눔후원회</title>
+<meta name="description" content="후원하기 · 만원의 불빛 하나가 이웃의 겨울 저녁을 밝힙니다. 크리스마스 칸타타 사랑나눔공연관람 후원 요청.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:site_name" content="온누리행복나눔후원회">
+<meta property="og:title" content="만원의 후원으로 따뜻한 온기를 전합니다">
+<meta property="og:description" content="후원하기">
+<meta property="og:url" content="https://onnuri-cantata.2eeunring.workers.dev/gamseong/">
+<meta property="og:image" content="https://onnuri-cantata.2eeunring.workers.dev/img/share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="만원의 후원으로 따뜻한 온기를 전합니다">
+<meta name="twitter:description" content="후원하기">
+<meta name="twitter:image" content="https://onnuri-cantata.2eeunring.workers.dev/img/share.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&family=Nanum+Pen+Script&family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --night:#0b1530; --night2:#14264a; --night3:#1d3a6e;
+  --gold:#d8b062; --glow:#f6dfa8; --cream:#fbf6ec; --paper:#f3ead9;
+  --ink:#2a2330; --sub:#7a6f6a; --rose:#e6b295; --line:#e6dcc8;
+  --serif:'Gowun Batang','Noto Serif KR','Batang',serif;
+  --hand:'Nanum Pen Script','Gowun Batang',cursive;
+  --sans:'Noto Sans KR','Malgun Gothic',sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--serif);color:var(--ink);background:var(--cream);line-height:1.9;font-size:17px;-webkit-text-size-adjust:100%;padding-bottom:78px}
+img,video{max-width:100%;display:block}
+a{color:inherit}
+.wrap{max-width:980px;margin:0 auto;padding:0 22px}
+section{padding:86px 0}
+.hand{font-family:var(--hand);color:var(--gold);font-size:26px;line-height:1.3}
+h2{font-weight:700;font-size:clamp(26px,5.4vw,38px);line-height:1.45;color:var(--night2);word-break:keep-all;margin:6px 0 14px}
+.dark h2{color:#fff}
+.lead{color:var(--sub);max-width:620px;word-break:keep-all}
+.dark .lead{color:#cdd6ec}
+.btn{display:inline-block;border:0;cursor:pointer;font-family:var(--sans);font-weight:700;font-size:16px;padding:15px 30px;border-radius:999px;text-decoration:none;transition:transform .2s,box-shadow .2s}
+.btn:active{transform:scale(.97)}
+.btn-glow{background:linear-gradient(180deg,#f8e3b0,var(--gold));color:var(--night);box-shadow:0 0 28px #f6dfa866}
+.btn-ghost{border:1.5px solid #f6dfa8aa;color:var(--glow);background:transparent}
+
+/* HERO */
+.hero{position:relative;min-height:100svh;display:flex;align-items:center;color:#fff;overflow:hidden;
+ background:linear-gradient(180deg,var(--night) 0%,#16295a 48%,#4b4670 78%,#c98f6c 100%)}
+.hero::after{content:"";position:absolute;left:50%;bottom:-20%;width:140%;aspect-ratio:1;transform:translateX(-50%);background:radial-gradient(circle,#f6dfa855 0%,transparent 60%);pointer-events:none}
+.flake{position:absolute;top:-10px;border-radius:50%;background:#fff;opacity:.7;animation:fall linear infinite;pointer-events:none}
+@keyframes fall{to{transform:translateY(110vh) translateX(30px)}}
+.tw{position:absolute;width:3px;height:3px;border-radius:50%;background:#fff;animation:tw 3.5s ease-in-out infinite}
+@keyframes tw{0%,100%{opacity:.15}50%{opacity:1}}
+.hero .wrap{position:relative;z-index:2;padding-top:60px;padding-bottom:90px}
+.hero .hand{font-size:30px}
+.hero h1{font-weight:700;font-size:clamp(36px,9vw,68px);line-height:1.4;margin:10px 0 22px;word-break:keep-all;text-shadow:0 0 30px #f6dfa844}
+.hero h1 em{font-style:normal;color:var(--glow)}
+.hero p.sub{max-width:520px;color:#e4e9f6;word-break:keep-all}
+.hero .meta{margin-top:26px;font-family:var(--sans);font-size:14px;color:#f6dfa8;line-height:1.8}
+.hero .btns{margin-top:32px;display:flex;gap:12px;flex-wrap:wrap}
+.scroll{position:absolute;bottom:26px;left:50%;transform:translateX(-50%);font-family:var(--hand);font-size:22px;color:#f6dfa8aa;z-index:2;animation:bob 2.4s ease-in-out infinite}
+@keyframes bob{50%{transform:translateX(-50%) translateY(6px)}}
+
+/* LETTER */
+.letter{background:var(--cream)}
+.paper{max-width:680px;margin:34px auto 0;background:#fffdf7;border-radius:6px;padding:46px 38px 38px;box-shadow:0 18px 50px #2a233014,0 2px 6px #2a23300d;transform:rotate(-.6deg);
+ background-image:repeating-linear-gradient(transparent 0,transparent 33px,#efe6d3 34px)}
+.paper p{font-size:18px;line-height:34px;word-break:keep-all;margin-bottom:34px}
+.paper .to{font-family:var(--hand);font-size:28px;color:var(--gold);line-height:34px}
+.paper .from{text-align:right;font-family:var(--hand);font-size:26px;color:var(--night2);margin:0;line-height:34px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:26px;justify-content:center}
+.chip{font-family:var(--sans);font-size:14px;font-weight:500;color:var(--night3);background:#fff;border:1px solid #d8b06288;padding:6px 16px;border-radius:999px}
+
+/* LIGHTS */
+.dark{background:linear-gradient(180deg,var(--night2),var(--night));color:#fff;position:relative;overflow:hidden}
+.tabs{display:flex;gap:8px;margin:28px 0 20px;flex-wrap:wrap}
+.tab{font-family:var(--sans);font-weight:700;font-size:14px;color:var(--glow);border:1.5px solid #f6dfa877;background:transparent;border-radius:999px;padding:8px 18px;cursor:pointer}
+.tab[aria-pressed="true"]{background:var(--glow);color:var(--night)}
+.lamp-box{background:#ffffff0d;border:1px solid #f6dfa833;border-radius:24px;padding:28px 22px}
+.lamp-head{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-bottom:20px;font-family:var(--sans);font-size:13px;color:#cdd6ec}
+.lamp-head b{font-family:var(--serif);font-size:20px;color:#fff}
+.lamps{display:grid;grid-template-columns:repeat(5,1fr);gap:14px;justify-items:center}
+.lamp{width:100%;max-width:92px;aspect-ratio:1;border-radius:50%;border:2px dashed #f6dfa866;background:transparent;cursor:pointer;color:#f6dfa899;font-family:var(--hand);font-size:22px;transition:all .35s;display:grid;place-items:center}
+.lamp.on{border:2px solid #fbe9bd;background:radial-gradient(circle at 50% 40%,#fff6dc,#f6dfa8 45%,#d8b062 100%);color:var(--night);box-shadow:0 0 26px 6px #f6dfa888,0 0 70px 14px #f6dfa833}
+.readout{margin-top:24px;text-align:center}
+.readout .big{font-size:clamp(22px,5vw,30px);font-weight:700}
+.readout .big em{font-style:normal;color:var(--glow)}
+.readout p{font-family:var(--sans);font-size:14px;color:#cdd6ec;margin-top:6px;word-break:keep-all}
+.mode{display:flex;gap:10px;margin-top:22px;flex-wrap:wrap}
+.mode button{flex:1;min-width:140px;font-family:var(--sans);font-weight:700;font-size:15px;padding:14px;border-radius:14px;cursor:pointer;border:1.5px solid #f6dfa888;background:transparent;color:var(--glow)}
+.mode button:first-child{background:linear-gradient(180deg,#f8e3b0,var(--gold));color:var(--night);border-color:transparent}
+.tip{font-family:var(--sans);font-size:13px;color:#aebbd9;margin-top:12px;word-break:keep-all}
+
+/* MOMENTS */
+.moments{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:34px}
+.moment{background:#fff;border-radius:20px;padding:28px 24px;box-shadow:0 10px 30px #2a23300d;text-align:center}
+.moment .hand{font-size:34px}
+.moment h3{font-size:19px;color:var(--night2);margin:6px 0 8px;word-break:keep-all}
+.moment p{font-size:15px;color:var(--sub);line-height:1.8;word-break:keep-all}
+.proof{margin-top:46px;text-align:center}
+.proof .hand{font-size:28px}
+.nums{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:16px}
+.num{background:linear-gradient(180deg,var(--night2),var(--night));color:#fff;border-radius:20px;padding:26px 20px}
+.num b{display:block;font-size:clamp(34px,7vw,46px);color:var(--glow);line-height:1.2}
+.num p{font-family:var(--sans);font-size:14px;color:#dbe3f5;margin-top:6px;line-height:1.7;word-break:keep-all}
+.num small{display:block;margin-top:10px;font-family:var(--sans);font-size:11.5px;color:#aebbd9;line-height:1.5}
+.kr{margin-top:14px;background:#fff;border:1px solid var(--line);border-radius:16px;padding:18px 22px;font-family:var(--sans);font-size:14.5px;text-align:left;word-break:keep-all}
+.kr small{display:block;margin-top:4px;color:var(--sub);font-size:12px}
+
+/* SHOW */
+.show{background:var(--paper)}
+.acts{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:30px 0}
+.act{background:#fffdf7;border-radius:20px;padding:26px 24px;text-align:center}
+.act .hand{font-size:26px}
+.act h3{font-size:18px;color:var(--night2);margin:4px 0;word-break:keep-all}
+.act p{font-size:14.5px;color:var(--sub)}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;text-align:center}
+.stat b{display:block;font-size:clamp(28px,6vw,42px);color:var(--night3);line-height:1.2}
+.stat span{font-family:var(--sans);font-size:13px;color:var(--sub)}
+.videos{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:34px}
+.vid{background:var(--night);border-radius:20px;overflow:hidden}
+.vid video{width:100%;aspect-ratio:16/9;object-fit:cover;background:#000}
+.vid p{color:#fff;font-family:var(--sans);font-size:14px;padding:12px 16px}
+.broch{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:20px}
+.broch img{border-radius:14px;box-shadow:0 8px 24px #2a23301a}
+
+/* MEMORIES */
+.polas{display:grid;grid-template-columns:repeat(3,1fr);gap:26px 20px;margin-top:40px}
+.pola{background:#fff;padding:12px 12px 8px;box-shadow:0 10px 26px #2a233018;transform:rotate(-1.8deg);transition:transform .3s}
+.pola:nth-child(even){transform:rotate(1.6deg)}
+.pola:nth-child(3n){transform:rotate(-.6deg)}
+.pola:hover{transform:rotate(0) scale(1.02)}
+.pola img{width:100%;aspect-ratio:4/3;object-fit:cover;background:var(--night2)}
+.pola.noimg img{display:none}
+.pola.noimg::before{content:"사진";display:grid;place-items:center;aspect-ratio:4/3;background:var(--night2);color:var(--glow);font-family:var(--sans);font-size:13px}
+.pola figcaption{font-family:var(--hand);font-size:21px;line-height:1.25;color:var(--night2);padding:10px 4px 6px;word-break:keep-all;min-height:56px}
+
+/* HOW */
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:32px 0}
+.step{background:#ffffff0f;border:1px solid #f6dfa833;border-radius:20px;padding:24px 22px}
+.step b{display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--glow);color:var(--night);font-family:var(--sans);font-size:15px;margin-bottom:10px}
+.step h3{font-size:18px;margin-bottom:4px}
+.step p{font-family:var(--sans);font-size:14px;color:#cdd6ec;word-break:keep-all;line-height:1.7}
+.acct{background:#fffdf7;color:var(--ink);border-radius:22px;padding:28px 26px;display:flex;gap:20px;justify-content:space-between;align-items:center;flex-wrap:wrap}
+.acct small{font-family:var(--sans);color:var(--sub);font-size:13px}
+.acct .no{font-weight:700;font-size:clamp(24px,6vw,34px);color:var(--night2);margin:2px 0}
+.acct .holder{font-family:var(--sans);font-size:14px;color:var(--sub)}
+.acct .btn-navy{background:var(--night2);color:#fff}
+.contact{margin-top:16px;display:flex;gap:12px;flex-wrap:wrap;font-family:var(--sans)}
+.contact div{flex:1;min-width:220px;border:1px solid #f6dfa833;border-radius:16px;padding:14px 18px;font-size:13.5px;color:#cdd6ec}
+.contact b{display:block;color:#fff;font-size:17px;margin-top:2px}
+.contact a{text-decoration:none}
+.note{margin-top:16px;font-family:var(--sans);font-size:13.5px;color:#cdd6ec;word-break:keep-all;line-height:1.8}
+.apply{margin-top:22px}
+
+/* CLOSING */
+.closing{text-align:center;padding:100px 0 90px;background:linear-gradient(180deg,var(--night),#2a2c58 60%,#8e6a78);color:#fff}
+.closing p.q{font-size:clamp(22px,5.4vw,34px);line-height:1.7;word-break:keep-all;max-width:640px;margin:10px auto 0}
+.closing .hand{font-size:30px}
+footer{background:#08102a;color:#8b99bd;text-align:center;font-family:var(--sans);font-size:12.5px;line-height:1.9;padding:30px 20px 40px}
+footer b{color:#e4e9f6}
+
+.sticky{position:fixed;left:0;right:0;bottom:0;z-index:20;background:#0b1530ee;backdrop-filter:blur(8px);padding:10px 16px;display:flex;align-items:center;justify-content:center;gap:14px;border-top:1px solid #f6dfa833}
+.sticky span{font-family:var(--hand);font-size:22px;color:var(--glow);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}
+.sticky .btn{padding:10px 20px;font-size:15px;white-space:nowrap;flex-shrink:0}
+.toast{position:fixed;left:50%;bottom:92px;transform:translateX(-50%) translateY(20px);background:var(--night);color:#fff;font-family:var(--sans);padding:10px 18px;border-radius:999px;font-size:14px;opacity:0;transition:all .25s;z-index:30;pointer-events:none}
+.toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
+.reveal{opacity:0;transform:translateY(24px);transition:opacity .9s,transform .9s}
+.reveal.in{opacity:1;transform:none}
+
+@media(max-width:760px){
+  section{padding:64px 0}
+  .moments,.nums,.steps{grid-template-columns:1fr}
+  .acts,.videos{grid-template-columns:1fr}
+  .polas{grid-template-columns:repeat(2,1fr);gap:20px 14px}
+  .paper{padding:34px 24px 28px}
+  .paper p{font-size:17px}
+  .lamps{gap:10px}
+}
+@media(max-width:340px){.polas{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){.flake,.tw,.scroll{animation:none}.reveal{opacity:1;transform:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<!-- 히어로 -->
+<header class="hero" id="top">
+  <div class="wrap">
+    <div class="hand">올겨울, 이웃에게 따뜻한 한 자리를</div>
+    <h1>만원의 후원으로<br><em>따뜻한 온기를</em><br>전합니다</h1>
+    <p class="sub">만원 한 조각이 모여 어르신, 다문화·한부모 가정, 아동과 청소년의 객석 한 자리가 됩니다. 시민 여러분의 사랑나눔공연관람 후원을 요청드립니다.</p>
+    <div class="meta">그라시아스 크리스마스 칸타타 · 25주년 스페셜 시즌<br>2027년 1월 17일(일) 13:00 · 17:00 &nbsp;|&nbsp; 3·15아트홀 대극장 (창원)</div>
+    <div class="btns">
+      <a class="btn btn-glow" href="#lights">만원의 불빛 켜 보기</a>
+      <a class="btn btn-ghost" href="#how">후원 방법 보기</a>
+    </div>
+  </div>
+  <div class="scroll">아래로</div>
+</header>
+
+<!-- 편지 -->
+<section class="letter">
+  <div class="wrap reveal">
+    <div class="hand" style="text-align:center">이웃 여러분께</div>
+    <h2 style="text-align:center">겨울 저녁, 한 통의 편지</h2>
+    <div class="paper">
+      <p class="to">안녕하세요, 이웃 여러분.</p>
+      <p>겨울이 깊어 갈수록 더 쓸쓸해지는 자리가 있습니다. 따뜻한 음악 앞에 앉아 본 지 오래된 분들, 그런 객석이 낯설고 먼 분들이 우리 곁에 계십니다.</p>
+      <p>만원 한 조각이 모여 그분들의 객석 한 자리가 됩니다. 그 자리에서 듣는 노래 한 곡이 마음을 먼저 녹이고, 내일을 걸어갈 힘이 되어 줄 것입니다.</p>
+      <p>여러분의 작은 나눔이, 한 이웃의 잊지 못할 크리스마스가 됩니다.</p>
+      <p class="from">온누리행복나눔후원회 드림</p>
+    </div>
+    <div class="chips"><span class="chip">어르신</span><span class="chip">다문화 가정</span><span class="chip">한부모 가정</span><span class="chip">아동</span><span class="chip">청소년</span></div>
+  </div>
+</section>
+
+<!-- 만원의 불빛 -->
+<section class="dark" id="lights">
+  <div class="wrap reveal">
+    <div class="hand">만원의 행복</div>
+    <h2>만원 한 조각이<br>불빛 하나를 켭니다</h2>
+    <p class="lead">입장권 한 장은 만원 조각이 모여 완성됩니다. 불빛을 눌러 내가 함께할 만원을 켜 보세요. 남은 불빛은 다른 시민의 만원이 함께 켭니다.</p>
+    <div class="tabs" role="group" aria-label="좌석 등급">
+      <button class="tab" data-tier="S" aria-pressed="true">S석 · 6만 원</button>
+      <button class="tab" data-tier="R" aria-pressed="false">R석 · 8만 원</button>
+      <button class="tab" data-tier="VIP" aria-pressed="false">VIP석 · 10만 원</button>
+    </div>
+    <div class="lamp-box">
+      <div class="lamp-head"><b id="tTitle">S석 한 자리</b><span>크리스마스 칸타타 · 2027.1.17(일) · 3·15아트홀</span></div>
+      <div class="lamps" id="lamps"></div>
+      <div class="readout">
+        <div class="big" id="readBig">켜진 불빛 <em>0</em>개</div>
+        <p id="readSub">불빛을 눌러 보세요.</p>
+      </div>
+      <div class="mode" role="group" aria-label="후원 방식">
+        <button id="mOnce" aria-pressed="true">일시후원</button>
+        <button id="mMonthly" aria-pressed="false">정기후원 (CMS 자동이체)</button>
+      </div>
+      <p class="tip" id="modeTip"></p>
+      <p class="tip">일시후원 · 정기후원 버튼을 누르면 후원 신청 창이 열립니다. (참고용 입장권 가격: S석 6만 원 / R석 8만 원 / VIP석 10만 원)</p>
+    </div>
+  </div>
+</section>
+
+<!-- 공연이 건네는 마음 -->
+<section>
+  <div class="wrap reveal">
+    <div class="hand">한 편의 공연이</div>
+    <h2>한 사람의 삶을 바꿉니다</h2>
+    <div class="moments">
+      <div class="moment"><div class="hand">하나</div><h3>마음이 먼저 따뜻해집니다</h3><p>좋은 음악과 이야기를 함께 듣는 시간은 마음을 풀어 주고 기운을 북돋웁니다.</p></div>
+      <div class="moment"><div class="hand">둘</div><h3>이웃과 다시 연결됩니다</h3><p>같은 객석에 앉아 박수를 나누는 경험이 고립감을 덜고 이웃과의 관계를 이어 줍니다.</p></div>
+      <div class="moment"><div class="hand">셋</div><h3>내일을 향한 힘이 생깁니다</h3><p>잊지 못할 하루의 기억은 일상으로 돌아가 다시 걸어갈 힘이 됩니다.</p></div>
+    </div>
+    <div class="proof">
+      <div class="hand">연구도 말합니다</div>
+      <div class="nums">
+        <div class="num"><b>32%↓</b><p>몇 달에 한 번 공연·전시·영화를 즐긴 50세 이상은 10년 뒤 우울증이 생길 위험이 낮았습니다.</p><small>영국 2,148명 추적조사 · Fancourt &amp; Tymoszuk, 영국정신의학저널 2019</small></div>
+        <div class="num"><b>48%↓</b><p>한 달에 한 번 이상 즐긴 경우 위험이 더 낮았습니다. 자주 볼수록 효과가 커지는 경향이 확인됐습니다.</p><small>같은 연구 · 관람 횟수가 많을수록 위험 감소</small></div>
+        <div class="num"><b>5만 명</b><p>노르웨이 성인 5만여 명 조사에서 콘서트·연극 등 관람 활동은 낮은 불안·우울과 연관됐습니다.</p><small>Cuypers 외, 역학·지역사회보건저널 2012</small></div>
+      </div>
+      <div class="kr"><b>국내 연구</b> · 65세 이상 1인 가구·부부 가구 노인에서 공연·운동경기 관람이 낮은 우울 위험과 가장 크게 연관된 활동이었습니다.<small>박정혜, 「노인의 우울 관련 요인」, 2024</small></div>
+    </div>
+  </div>
+</section>
+
+<!-- 공연 소개 -->
+<section class="show" id="show">
+  <div class="wrap reveal">
+    <div class="hand">그라시아스 크리스마스 칸타타 · 25주년 스페셜 시즌</div>
+    <h2>이웃과 함께 들을 노래</h2>
+    <p class="lead">공연 주최는 (사)그라시아스합창단입니다. 온누리행복나눔후원회가 시민 여러분의 후원을 모아 이웃의 관람을 돕습니다.</p>
+    <div class="acts">
+      <div class="act"><div class="hand">첫 번째 이야기 · 뮤지컬</div><h3>「너희를 위하여 구주가 나셨으니」</h3><p>베들레헴, 아기 예수의 탄생</p></div>
+      <div class="act"><div class="hand">두 번째 이야기 · 콘서트</div><h3>「크리스마스의 선율」</h3><p>캐럴과 클래식</p></div>
+    </div>
+    <div class="stats">
+      <div class="stat"><b>41</b><span>개국</span></div>
+      <div class="stat"><b>128</b><span>개 도시</span></div>
+      <div class="stat"><b>200만</b><span>명 관객</span></div>
+    </div>
+    <div class="videos">
+      <div class="vid"><video controls preload="none" playsinline poster="../video/concert_poster.jpg"><source src="../video/concert.mp4" type="video/mp4"></video><p>크리스마스 콘서트 영상 『북치는 소년』</p></div>
+      <div class="vid"><video controls preload="none" playsinline poster="../video/promo_poster.jpg"><source src="../video/promo.mp4" type="video/mp4"></video><p>25주년 공연 홍보영상</p></div>
+    </div>
+    <div class="broch">
+      <img src="../img/brochure1.jpg" alt="공연 팸플릿 속면" loading="lazy" onerror="this.parentNode.style.display='none'">
+      <img src="../img/brochure2.jpg" alt="공연 팸플릿 겉면" loading="lazy" onerror="this.style.display='none'">
+    </div>
+  </div>
+</section>
+
+<!-- 함께한 기억 -->
+<section>
+  <div class="wrap reveal">
+    <div class="hand">지난 겨울들의 기억</div>
+    <h2>만원이 모여 이렇게 닿았습니다</h2>
+    <p class="lead">온누리행복나눔후원회는 실버대학, 행복밥상, 인성캠프, 지역아동센터, 부모교육, 도서보급, 문화공연관람 지원으로 이웃 곁을 지키고 있습니다. 후원금은 100% 공익 목적에 집행하고 결산을 공개합니다.</p>
+    <div class="polas">
+      <figure class="pola"><img src="../img/activity-9.jpg" alt="" loading="lazy" onerror="this.closest('figure').classList.add('noimg')"><figcaption>2026 크리스마스 칸타타 관람 후원</figcaption></figure>
+      <figure class="pola"><img src="../img/activity-7.jpg" alt="" loading="lazy" onerror="this.closest('figure').classList.add('noimg')"><figcaption>2024 크리스마스 칸타타 관람 후원 세아에샵, 다문화 가족</figcaption></figure>
+      <figure class="pola"><img src="../img/activity-1.jpg" alt="" loading="lazy" onerror="this.closest('figure').classList.add('noimg')"><figcaption>2023 크리스마스 칸타타 관람 후원</figcaption></figure>
+      <figure class="pola"><img src="../img/activity-8.jpg" alt="" loading="lazy" onerror="this.closest('figure').classList.add('noimg')"><figcaption>2024 굿뉴스코 페스티벌 관람 후원</figcaption></figure>
+      <figure class="pola"><img src="../img/activity-4.jpg" alt="" loading="lazy" onerror="this.closest('figure').classList.add('noimg')"><figcaption>2026 숲체험</figcaption></figure>
+      <figure class="pola"><img src="../img/activity-3.jpg" alt="" loading="lazy" onerror="this.closest('figure').classList.add('noimg')"><figcaption>2024 실버, 젊음의 잔치 부산 나들이</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<!-- 후원 방법 -->
+<section class="dark" id="how">
+  <div class="wrap reveal">
+    <div class="hand">마음을 이어 행복을 나눕니다</div>
+    <h2>작은 나눔이<br>객석 한 자리가 됩니다</h2>
+    <p class="lead">정기후원(CMS 자동이체)과 일시후원 모두 가능합니다. 부담 없는 만원부터 시작해 주세요.</p>
+    <div class="steps">
+      <div class="step"><b>1</b><h3>후원 방법 정하기</h3><p>정기후원(CMS 자동이체) 또는 일시후원을 정합니다.</p></div>
+      <div class="step"><b>2</b><h3>후원금 보내기</h3><p>아래 계좌로 보내거나 담당자에게 전화로 문의합니다.</p></div>
+      <div class="step"><b>3</b><h3>기부금영수증 받기</h3><p>신청하시면 연말정산 소득공제용 영수증이 발급됩니다. (소득세법)</p></div>
+    </div>
+    <div class="acct">
+      <div>
+        <small>후원 계좌</small>
+        <div class="no">농축협 3511252783713</div>
+        <div class="holder">예금주 온누리행복나눔후원회</div>
+      </div>
+      <button class="btn btn-navy" id="copyBtn">계좌번호 복사</button>
+    </div>
+    <div class="contact">
+      <div>후원 문의<b><a href="tel:0552928041">055-292-8041</a></b>온누리행복나눔후원회 담당자</div>
+    </div>
+    <div class="apply"><button class="btn btn-glow" id="applyBtn">후원 신청하기</button></div>
+    <p class="note">기부금영수증은 신청하시면 발급됩니다. 후원 문의는 담당자에게 연락해 주세요.<br>입장권 참고가 · VIP석 10만 원 / R석 8만 원 / S석 6만 원</p>
+  </div>
+</section>
+
+<!-- 마무리 -->
+<div class="closing">
+  <div class="wrap reveal">
+    <div class="hand">올겨울, 우리 함께</div>
+    <p class="q">여러분의 작은 나눔이,<br>한 이웃의 잊지 못할<br>크리스마스가 됩니다.</p>
+  </div>
+</div>
+<footer>
+  <b>온누리행복나눔후원회</b><br>
+  크리스마스 칸타타 25주년 스페셜 시즌 사랑나눔공연관람 후원 요청<br>
+  공연 주최 (사)그라시아스합창단
+</footer>
+
+<div class="sticky"><span>만원의 온기, 함께해 주세요</span><a class="btn btn-glow" href="#how">후원하기</a></div>
+<div class="toast" id="toast">계좌번호를 복사했습니다</div>
+
+<script>
+(function(){
+  /* 눈송이·별 */
+  var hero=document.getElementById('top');
+  var reduce=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if(!reduce){
+    for(var i=0;i<26;i++){
+      var f=document.createElement('i');f.className='flake';
+      var s=2+Math.random()*4;
+      f.style.cssText='left:'+Math.random()*100+'%;width:'+s+'px;height:'+s+'px;opacity:'+(.3+Math.random()*.6)+';animation-duration:'+(9+Math.random()*12)+'s;animation-delay:-'+Math.random()*14+'s';
+      hero.appendChild(f);
+    }
+    for(var j=0;j<18;j++){
+      var t=document.createElement('i');t.className='tw';
+      t.style.cssText='left:'+Math.random()*100+'%;top:'+Math.random()*55+'%;animation-delay:-'+Math.random()*4+'s';
+      hero.appendChild(t);
+    }
+  }
+  /* 스크롤 등장 */
+  var rv=document.querySelectorAll('.reveal');
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12});
+    Array.prototype.forEach.call(rv,function(el){io.observe(el)});
+  }else{Array.prototype.forEach.call(rv,function(el){el.classList.add('in')})}
+
+  /* 만원의 불빛 */
+  var TIERS={S:{n:6,label:'S석'},R:{n:8,label:'R석'},VIP:{n:10,label:'VIP석'}};
+  var tier='S',filled=0,monthly=false;
+  var lampsEl=document.getElementById('lamps'),big=document.getElementById('readBig'),sub=document.getElementById('readSub');
+  var tTitle=document.getElementById('tTitle'),tip=document.getElementById('modeTip');
+  var mOnce=document.getElementById('mOnce'),mMonthly=document.getElementById('mMonthly');
+  function render(){
+    var t=TIERS[tier],i,html='';
+    tTitle.textContent=t.label+' 한 자리 · '+t.n+'만 원';
+    lampsEl.style.gridTemplateColumns='repeat('+(t.n===8?4:5)+',1fr)';
+    for(i=0;i<t.n;i++){html+='<button class="lamp'+(i<filled?' on':'')+'" data-i="'+i+'" aria-label="만원 불빛 '+(i+1)+'">'+(i<filled?'만원':(i+1))+'</button>'}
+    lampsEl.innerHTML=html;
+    var rest=t.n-filled;
+    big.innerHTML='켜진 불빛 <em>'+filled+'</em>개'+(filled?' · '+filled+'만 원':'');
+    if(!filled){sub.textContent='불빛을 눌러 보세요. 만원부터 시작해도 충분합니다.'}
+    else if(!rest){sub.textContent=t.label+' 한 자리에 불빛이 모두 켜졌습니다. 한 이웃의 크리스마스가 됩니다.'}
+    else{sub.textContent='남은 '+rest+'개의 불빛은 다른 시민의 만원이 함께 켭니다.'}
+    if(monthly){tip.textContent=filled?('정기후원(CMS)으로 매월 '+filled+'만 원이면 1년 '+(filled*12)+'만 원의 사랑나눔공연관람 후원이 이어집니다.'):'매월 만원씩 이어 가는 정기후원도 가능합니다.'}
+    else{tip.textContent=filled?('일시후원으로 '+filled+'만 원을 보내 주시면 됩니다. 아래 후원 계좌 또는 담당자(055-292-8041)에게 문의해 주세요.'):'한 번에 보내는 일시후원입니다.'}
+  }
+  lampsEl.addEventListener('click',function(e){var b=e.target.closest('.lamp');if(!b)return;var i=+b.getAttribute('data-i');filled=(filled===i+1)?i:i+1;render()});
+  Array.prototype.forEach.call(document.querySelectorAll('.tab'),function(b){
+    b.addEventListener('click',function(){
+      tier=b.getAttribute('data-tier');
+      Array.prototype.forEach.call(document.querySelectorAll('.tab'),function(x){x.setAttribute('aria-pressed',x===b)});
+      if(filled>TIERS[tier].n)filled=TIERS[tier].n;render();
+    });
+  });
+  var DONATE_URL='https://my.bankcms.co.kr/NH4pFB';
+  function openDonate(){
+    var w=480,h=820,l=Math.max(0,Math.round((screen.width-w)/2)),tp=Math.max(0,Math.round((screen.height-h)/2));
+    var pop=window.open(DONATE_URL,'onnuriDonate','width='+w+',height='+h+',left='+l+',top='+tp+',scrollbars=yes,resizable=yes');
+    if(!pop){pop=window.open(DONATE_URL,'_blank')}
+    if(!pop){window.location.href=DONATE_URL}else{try{pop.focus()}catch(e){}}
+  }
+  function setMode(m){monthly=m;mOnce.setAttribute('aria-pressed',!m);mMonthly.setAttribute('aria-pressed',m);render()}
+  mOnce.addEventListener('click',function(){setMode(false);openDonate()});
+  mMonthly.addEventListener('click',function(){setMode(true);openDonate()});
+  document.getElementById('applyBtn').addEventListener('click',openDonate);
+
+  /* 계좌 복사 */
+  var toast=document.getElementById('toast');
+  function show(m){toast.textContent=m;toast.classList.add('show');setTimeout(function(){toast.classList.remove('show')},1800)}
+  document.getElementById('copyBtn').addEventListener('click',function(){
+    var no='3511252783713';
+    function fb(){var t=document.createElement('textarea');t.value=no;document.body.appendChild(t);t.select();try{document.execCommand('copy');show('계좌번호를 복사했습니다')}catch(e){show('계좌번호: '+no)}document.body.removeChild(t)}
+    if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(no).then(function(){show('계좌번호를 복사했습니다')},fb)}else{fb()}
+  });
+  render();
+})();
+</script>
+</body>
+</html>
