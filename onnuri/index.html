@@ -112,6 +112,20 @@ h2{font-family:var(--serif);font-size:clamp(25px,5vw,36px);line-height:1.35;colo
 .cite{font-size:12.5px;color:var(--sub);margin-top:16px}
 .closing{font-family:var(--serif);font-size:19px;color:var(--navy);margin-top:22px;font-weight:700;word-break:keep-all}
 
+/* EVIDENCE */
+.evid-title{font-family:var(--serif);font-size:clamp(19px,4vw,24px);color:var(--navy-d);margin:44px 0 6px;word-break:keep-all}
+.evid-sub{font-size:14.5px;color:var(--sub);word-break:keep-all}
+.evid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:18px}
+.ev{background:var(--navy);color:#fff;border-radius:16px;padding:20px 18px}
+.ev b{display:block;font-family:var(--serif);font-size:clamp(30px,6vw,40px);color:var(--gold);line-height:1.15}
+.ev p{font-size:14px;color:#dfe6f3;margin-top:6px;word-break:keep-all}
+.ev small{display:block;margin-top:10px;font-size:12px;color:var(--gold-l);line-height:1.5}
+.evid-kr{margin-top:12px;background:#fff;border:1px solid var(--line);border-left:4px solid var(--gold);border-radius:0 14px 14px 0;padding:16px 18px;font-size:14.5px;word-break:keep-all}
+.evid-kr small{display:block;margin-top:6px;font-size:12px;color:var(--sub)}
+.evid-note{margin-top:14px;font-size:12.5px;color:var(--sub);line-height:1.6;word-break:keep-all}
+.refs{margin-top:10px;font-size:12px;color:var(--sub);line-height:1.6;padding-left:16px}
+.refs li{margin-bottom:3px;word-break:keep-all}
+
 /* SHOW */
 .show{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
 .acts{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:26px 0}
@@ -178,7 +192,7 @@ footer b{color:#fff}
 
 @media(max-width:720px){
   section{padding:52px 0}
-  .facts,.cards,.steps{grid-template-columns:1fr}
+  .facts,.cards,.steps,.evid{grid-template-columns:1fr}
   .acts,.videos,.promise-grid{grid-template-columns:1fr}
   .gallery{grid-template-columns:repeat(2,1fr)}
   .stats .stat span{font-size:12px}
@@ -261,6 +275,22 @@ footer b{color:#fff}
       <div class="card"><i>03</i><h3>내일을 향한 힘이 생깁니다</h3><p>잊지 못할 하루의 기억은 일상으로 돌아가 다시 걸어갈 힘이 됩니다.</p></div>
     </div>
     <p class="cite">근거: WHO 유럽사무소 보고서(2019), 국내 노인실태조사 분석(2020)</p>
+
+    <h3 class="evid-title">연구가 말해 주는 공연 관람의 힘</h3>
+    <p class="evid-sub">공연·전시 같은 문화 관람은 우울감이 낮은 것과 꾸준히 연관된다는 연구가 있습니다.</p>
+    <div class="evid">
+      <div class="ev"><b>32%↓</b><p>몇 달에 한 번 공연·전시·영화를 즐긴 50세 이상은, 10년 뒤 우울증이 생길 위험이 낮았습니다.</p><small>영국 2,148명 추적조사 · Fancourt &amp; Tymoszuk, 영국정신의학저널 2019</small></div>
+      <div class="ev"><b>48%↓</b><p>한 달에 한 번 이상 즐긴 경우에는 위험이 더 낮았습니다. 자주 볼수록 효과가 커지는 경향이 확인됐습니다.</p><small>같은 연구 · 관람 횟수가 많을수록 위험 감소</small></div>
+      <div class="ev"><b>5만 명</b><p>노르웨이 성인 5만여 명 조사에서 콘서트·연극 등 관람 활동은 낮은 불안·우울과 연관됐습니다.</p><small>Cuypers 외, 역학·지역사회보건저널 2012</small></div>
+    </div>
+    <div class="evid-kr"><b>국내 연구</b> · 65세 이상 1인 가구·부부 가구 노인에서 공연·운동경기 관람이 낮은 우울 위험과 가장 크게 연관된 활동이었습니다.<small>박정혜, 「노인의 우울 관련 요인」, 2024</small></div>
+    <p class="evid-note">위 결과는 관찰 연구에서 확인된 연관성으로, 공연 관람이 우울증을 치료한다는 뜻은 아닙니다. 다만 외출, 사람들과의 만남, 음악과 이야기에 마음을 기울이는 시간이 함께 마음 건강을 지키는 힘이 된다고 연구자들은 설명합니다.</p>
+    <ol class="refs">
+      <li>Fancourt D, Tymoszuk U. Cultural engagement and incident depression in older adults: evidence from the English Longitudinal Study of Ageing. Br J Psychiatry. 2019;214(4):225-229.</li>
+      <li>Cuypers K, et al. Patterns of receptive and creative cultural activities and their association with perceived health, anxiety, depression and satisfaction with life among adults: the HUNT study, Norway. J Epidemiol Community Health. 2012;66(8):698-703.</li>
+      <li>Fancourt D, Finn S. What is the evidence on the role of the arts in improving health and well-being? A scoping review. WHO Regional Office for Europe; 2019.</li>
+      <li>박정혜. 노인의 우울 관련 요인. 2024.</li>
+    </ol>
     <p class="closing">여러분의 작은 나눔이, 한 이웃의 잊지 못할 크리스마스가 됩니다.</p>
   </div>
 </section>
